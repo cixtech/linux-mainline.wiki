@@ -21,6 +21,6 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 | PCIe || '''Reviewing''' || [https://lore.kernel.org/linux-pci/20251020042857.706786-1-hans.zhang@cixtech.com/] || Hans Zhang ||
 |-
-| Reset || '''Internal Reviewing''' ||  || Gary Yang ||
+| Reset || '''Internal Reviewing''' ||  [] || Gary Yang ||
 |-
 |}
