@@ -57,6 +57,8 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 | RPMSG || '''Planning''' || &nbsp;
 |-
+| GMAG || '''Planning''' || &nbsp;
+|-
 | System PM || '''Planning''' || &nbsp;
 |-
 |}
