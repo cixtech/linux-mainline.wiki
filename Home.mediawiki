@@ -27,6 +27,36 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 | DMA || '''Reviewing''' || [https://lkml.org/lkml/2025/11/17/69]
 |-
-| GPIO || '''Reviewing''' || &nbsp;
+| GPIO || '''Planning''' || &nbsp;
+|-
+| Power Domain || '''Planning''' || &nbsp;
+|-
+| USB || '''Planning''' || &nbsp;
+|-
+| USB/DP Combo PHY || '''Planning''' || &nbsp;
+|-
+| CPU Idle || '''Planning''' || &nbsp;
+|-
+| CPU DVFS || '''Planning''' || &nbsp;
+|-
+| I2S || '''Planning''' || &nbsp;
+|-
+| DPU || '''Planning''' || &nbsp;
+|-
+| DP || '''Planning''' || &nbsp;
+|-
+| GPU || '''Planning''' || &nbsp;
+|-
+| VPU || '''Planning''' || &nbsp;
+|-
+| NPU || '''Planning''' || &nbsp;
+|-
+| ISP || '''Planning''' || &nbsp;
+|-
+| CSI || '''Planning''' || &nbsp;
+|-
+| RPMSG || '''Planning''' || &nbsp;
+|-
+| System PM || '''Planning''' || &nbsp;
 |-
 |}
