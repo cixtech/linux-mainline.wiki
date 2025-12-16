@@ -9,11 +9,11 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 ! Component !! Status !! Link
 |-
-| Basic DT || '''Merged''' || [https://lore.kernel.org/all/20250721144500.302202-1-peter.chen@cixtech.com/]
+| Basic DT || '''v6.17-rc1''' || [https://lore.kernel.org/all/20250721144500.302202-1-peter.chen@cixtech.com/]
 |-
-| MAILBOX/UART/Clock || '''Merged''' || [https://lore.kernel.org/all/20250721144500.302202-1-peter.chen@cixtech.com/]
+| MAILBOX/UART/Clock || '''v6.17-rc1''' || [https://lore.kernel.org/all/20250721144500.302202-1-peter.chen@cixtech.com/]
 |-
-| I2C & I3C || '''Merged''' || [https://lore.kernel.org/all/20250903084713.3221907-1-jun.guo@cixtech.com/]
+| I2C & I3C || '''v6.18-rc1''' || [https://lore.kernel.org/all/20250903084713.3221907-1-jun.guo@cixtech.com/]
 |-
 | SPI || '''v6.19-rc1''' || [https://lore.kernel.org/r/20250919013118.853078-1-jun.guo@cixtech.com/]
 |-
@@ -21,10 +21,12 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 | PCIe || '''v6.19-rc1''' || [https://lore.kernel.org/linux-pci/20251020042857.706786-1-hans.zhang@cixtech.com/]
 |-
-| HDA || '''Reviewing''' || [https://lore.kernel.org/all/20251205154621.3019640-1-joakim.zhang@cixtech.com/ v6]
+| HDA || '''v6.20-rc1''' || [https://lore.kernel.org/all/20251205154621.3019640-1-joakim.zhang@cixtech.com/ v6]
 |-
 | Reset || '''Reviewing''' || [https://lore.kernel.org/all/20251124063235.952136-1-gary.yang@cixtech.com/ v3]
 |-
 | DMA || '''Reviewing''' || [https://lkml.org/lkml/2025/11/17/69]
+|-
+| GPIO || '''Reviewing''' || &nbsp;
 |-
 |}
