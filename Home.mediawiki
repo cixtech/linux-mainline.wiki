@@ -21,7 +21,7 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 | PCIe || '''v6.19-rc1''' || [https://lore.kernel.org/linux-pci/20251020042857.706786-1-hans.zhang@cixtech.com/]
 |-
-| HDA || '''v6.20-rc1''' || [https://lore.kernel.org/all/20251205154621.3019640-1-joakim.zhang@cixtech.com/ v6]
+| HDA || '''v6.19-rc1''' || [https://lore.kernel.org/all/20251205154621.3019640-1-joakim.zhang@cixtech.com/ v6]
 |-
 | Reset || '''Reviewing''' || [https://lore.kernel.org/all/20251124063235.952136-1-gary.yang@cixtech.com/ v3]
 |-
