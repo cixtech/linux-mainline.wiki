@@ -23,15 +23,17 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 | HDA || '''v6.19-rc1''' || [https://lore.kernel.org/all/20251205154621.3019640-1-joakim.zhang@cixtech.com/ v6]
 |-
-| Reset || '''Reviewing''' || [https://lore.kernel.org/all/20251124063235.952136-1-gary.yang@cixtech.com/ v3]
+| Reset || '''v7.1-rc1''' || [https://lore.kernel.org/all/20251124063235.952136-1-gary.yang@cixtech.com/ v3]
 |-
 | DMA || '''Reviewing''' || [https://lkml.org/lkml/2025/11/17/69]
 |-
-| GPIO || '''Planning''' || &nbsp;
+| GPIO || '''Reviewing''' || [https://lore.kernel.org/r/20260312094923.3473444-2-zichar.zhang@cixtech.com] 
 |-
-| Power Domain || '''Planning''' || &nbsp;
+| Power Domain || '''Reviewing''' || [https://lore.kernel.org/all/20260313114914.1564115-1-gary.yang@cixtech.com/]
 |-
-| USB || '''Planning''' || &nbsp;
+| USB || '''Reviewing''' || [https://lore.kernel.org/all/20260316064831.274865-1-peter.chen@cixtech.com/]
+|-
+| DPU || '''Reviewing''' || [https://lore.kernel.org/all/20260313033119.33686-1-cunyuan.liu@cixtech.com/]
 |-
 | USB/DP Combo PHY || '''Planning''' || &nbsp;
 |-
@@ -40,8 +42,6 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 | CPU DVFS || '''Planning''' || &nbsp;
 |-
 | I2S || '''Planning''' || &nbsp;
-|-
-| DPU || '''Planning''' || &nbsp;
 |-
 | DP || '''Planning''' || &nbsp;
 |-
