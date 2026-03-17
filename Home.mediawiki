@@ -67,6 +67,6 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 | Radxa Orion O6 || '''v6.17-rc1''' || [https://lore.kernel.org/all/20250721144500.302202-1-peter.chen@cixtech.com/]
 |-
-| Xunlong Orangepi 6 plus || '''v6.20-rc1''' || [https://lore.kernel.org/all/20260110093406.2700505-3-gary.yang@cixtech.com/ v4]
+| Xunlong Orangepi 6 plus || '''v7.0-rc1''' || [https://lore.kernel.org/all/20260110093406.2700505-3-gary.yang@cixtech.com/ v4]
 |-
 |}
