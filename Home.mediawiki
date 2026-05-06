@@ -27,19 +27,21 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 | DMA || '''Reviewing''' || [https://lkml.org/lkml/2025/11/17/69]
 |-
-| GPIO || '''Reviewing''' || [https://lore.kernel.org/r/20260312094923.3473444-2-zichar.zhang@cixtech.com] 
+| GPIO || '''v7.1-rc1''' || [https://lore.kernel.org/r/20260312094923.3473444-2-zichar.zhang@cixtech.com] 
 |-
-| Power Domain || '''Reviewing''' || [https://lore.kernel.org/all/20260313114914.1564115-1-gary.yang@cixtech.com/]
+| Power Domain || '''v7.1-rc1''' || [https://lore.kernel.org/all/20260313114914.1564115-1-gary.yang@cixtech.com/]
 |-
-| USB || '''Reviewing''' || [https://lore.kernel.org/all/20260316064831.274865-1-peter.chen@cixtech.com/]
+| USB || '''Reviewing''' || [https://lore.kernel.org/r/20260421023459.506145-3-peter.chen@cixtech.com]
 |-
-| DPU || '''Reviewing''' || [https://lore.kernel.org/all/20260313033119.33686-1-cunyuan.liu@cixtech.com/]
+| DPU || '''v7.1-rc1''' || [https://lore.kernel.org/all/20260313033119.33686-1-cunyuan.liu@cixtech.com/]
+|-
+| USB3 PHY || '''Planning''' || &nbsp;
 |-
 | USB/DP Combo PHY || '''Planning''' || &nbsp;
 |-
-| CPU Idle || '''Planning''' || &nbsp;
+| CPU Idle || '''Reviewing''' || [https://lore.kernel.org/r/20260424043436.162009-1-Devin.Li@cixtech.com]
 |-
-| CPU DVFS || '''Planning''' || &nbsp;
+| CPU DVFS || '''Reviewing''' || [https://lore.kernel.org/r/20260506025254.3602623-1-Devin.Li@cixtech.com]
 |-
 | I2S || '''Planning''' || &nbsp;
 |-
@@ -48,10 +50,6 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 | GPU || '''Planning''' || &nbsp;
 |-
 | VPU || '''Planning''' || &nbsp;
-|-
-| NPU || '''Planning''' || &nbsp;
-|-
-| ISP || '''Planning''' || &nbsp;
 |-
 | CSI || '''Planning''' || &nbsp;
 |-
