@@ -57,7 +57,7 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 | GMAC || '''Won't do''' || &nbsp;
 |-
-| System PM || '''Planning''' || &nbsp;
+| System PM || '''Won't do''' || &nbsp;
 |-
 !colspan="3" | CIX P1 (Sky1) SoC based boards
 |-
