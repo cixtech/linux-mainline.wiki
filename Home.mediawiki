@@ -49,13 +49,13 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 | GPU || '''Planning''' || &nbsp;
 |-
-| VPU || '''Planning''' || &nbsp;
+| VPU || '''Won't do''' || &nbsp;
 |-
-| CSI || '''Planning''' || &nbsp;
+| CSI || '''Won't do''' || &nbsp;
 |-
-| RPMSG || '''Planning''' || &nbsp;
+| RPMSG || '''Won't do''' || &nbsp;
 |-
-| GMAC || '''Planning''' || &nbsp;
+| GMAC || '''Won't do''' || &nbsp;
 |-
 | System PM || '''Planning''' || &nbsp;
 |-
