@@ -35,7 +35,7 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 | DPU || '''v7.1-rc1''' || [https://lore.kernel.org/all/20260313033119.33686-1-cunyuan.liu@cixtech.com/]
 |-
-| USB3 PHY || '''Planning''' || &nbsp;
+| USB3 PHY || '''Reviewing''' || &nbsp;
 |-
 | USB/DP Combo PHY || '''Planning''' || &nbsp;
 |-
@@ -43,9 +43,9 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 | CPU DVFS || '''v7.2-rc1''' || [https://lore.kernel.org/r/20260506025254.3602623-1-Devin.Li@cixtech.com]
 |-
-| I2S || '''Planning''' || &nbsp;
+| I2S || '''Reviewing''' || &nbsp;
 |-
-| DP || '''Planning''' || &nbsp;
+| DP || '''Reviewing''' || &nbsp;
 |-
 | GPU || '''Planning''' || &nbsp;
 |-
