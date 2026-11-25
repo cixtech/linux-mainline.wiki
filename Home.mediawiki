@@ -37,7 +37,7 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 | USB3 PHY || '''Reviewing''' || &nbsp;
 |-
-| USB/DP Combo PHY || '''Planning''' || &nbsp;
+| USB/DP Combo PHY || '''Reviewing''' || &nbsp;
 |-
 | CPU Idle || '''v7.2-rc1'' || [https://lore.kernel.org/r/20260424043436.162009-1-Devin.Li@cixtech.com]
 |-
@@ -47,7 +47,7 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 | DP || '''Reviewing''' || &nbsp;
 |-
-| GPU || '''Planning''' || &nbsp;
+| GPU || '''Reviewing''' || &nbsp;
 |-
 | VPU || '''Won't do''' || &nbsp;
 |-
