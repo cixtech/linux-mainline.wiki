@@ -47,7 +47,7 @@ This wiki page is used for CIX SoCs mainline Linux kernel status update.
 |-
 | DP || '''Reviewing''' || &nbsp;
 |-
-| GPU || '''Reviewing''' || &nbsp;
+| GPU || '''v7.5-rc1''' || &nbsp;
 |-
 | VPU || '''Won't do''' || &nbsp;
 |-
